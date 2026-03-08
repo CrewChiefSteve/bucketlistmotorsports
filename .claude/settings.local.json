@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git ls-remote https://github.com/CrewChiefSteve/bucketlistmotorsports.git)",
+      "Bash(node --version)",
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(git --version)",
+      "WebFetch(domain:ui.shadcn.com)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --yes)",
+      "Bash(git remote add origin https://github.com/CrewChiefSteve/bucketlistmotorsports.git)",
+      "Bash(npx shadcn@latest init -d --base-color zinc --style new-york)"
+    ]
+  }
+}
